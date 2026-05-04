@@ -52,6 +52,12 @@ header .innerHead .profil {
     gap: 12px;
 }
 
+header .innerHead .profil img{
+    width: 50px;
+    border-radius: 50%;
+    
+}
+
 nav {
     border-right: 2px solid #bebebe;
     background-color: #F5F6FA;
@@ -230,16 +236,21 @@ main table {
 
 main table td {
     padding: 10px 0 10px 20px;
+
 }
 
 main table th {
     padding: 10px 20px;
     text-align: start;
+    white-space: inherit;
+    
 }
 
 main table .tr {
+    height: 50px;
     background: #1856f4;
     color: white;
+    
 }
 
 main table tr:nth-child(even) {
@@ -278,7 +289,8 @@ main table tr edit_btn:last-child {
     justify-content: center;
     gap: 9px;
     cursor: pointer;
-    border: 2px solid #1e5eff;
+    border: 2px solid #D7DBEC;
+    padding-left: 5px;
 }
 
 .del_btn {
@@ -290,7 +302,7 @@ main table tr edit_btn:last-child {
     cursor: pointer;
     border: none;
     color: white;
-    background-color: rgb(196, 1, 1);
+    background-color: rgb(189, 0, 0);
     font-size: 13px;
 }
 
@@ -304,7 +316,7 @@ main table tr edit_btn:last-child {
     cursor: pointer; 
     border: none;
     color: white;
-    background-color: rgb(0, 185, 0);
+    background-color: rgb(0, 184, 0);
 }
 
 .del_btn img{
@@ -318,16 +330,16 @@ main table tr edit_btn:last-child {
 }
 
 .del_btn:hover{
-    background-color: rgb(219, 4, 4);
+    background-color: rgb(240, 2, 2);
     
 }
 
 .edit_btn:hover{
-    background-color: rgb(8, 208, 8);
+    background-color: rgb(1, 213, 1);
 }
 
 td{
     font-size: 15px;
     font-weight: 200;
-    font-family: sans-serif;
+    font-style: italic;
 }

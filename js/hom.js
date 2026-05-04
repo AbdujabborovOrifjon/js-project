@@ -1,18 +1,18 @@
-// API - https://692ad71d7615a15ff24dd733.mockapi.io/api/v1/product
 const Close = document.querySelector("#close")
 const submit = document.querySelector("#submit")
 const closeIcon = document.querySelector("#closeIcon")
 const add = document.querySelector("#add")
 const modal = document.querySelector(".modal")
 const blur = document.querySelector(".blur")
-const form = document.querySelector("#form")
-
+const form = document.querySelector(".form")
 const fullName = document.querySelector(".fUllName")
 const phoneNumber = document.querySelector(".phoneNumber")
 const brithday = document.querySelector(".brithday")
 const address = document.querySelector(".address")
 const course = document.querySelector(".course")
 const search = document.querySelector("#search")
+
+    // console.log(form);
 
 
 function createdUI(arr) {
@@ -146,7 +146,9 @@ submit.addEventListener("click", function () {
         course: course.value,
     }
 
-    if (Object.values(obj).length === 5) {
+    if (Object.values(obj).every((o)=> o.trim() !== "")) {
+
+
         fetch(edit_id ? `https://692ad7077615a15ff24dd6b2.mockapi.io/api/v1/products/${edit_id}` : 
             "https://692ad7077615a15ff24dd6b2.mockapi.io/api/v1/products", {
             method: edit_id ? "PUT" : "POST",
@@ -182,9 +184,10 @@ add.addEventListener("click", function () {
     submit.removeAttribute("edit_id")
 })
 
-form.addEventListener("click", function (e) {
-    e.preventDefault()
-})
+// form.addEventListener("click", function (e) {
+//     e.preventDefault()
+    
+// })
 
 let filter = document.querySelector("#filter")
 filter.addEventListener("change", function (e) {
@@ -197,13 +200,13 @@ filter.addEventListener("change", function (e) {
         })
 })
 
-search.addEventListener("change", function () {
+search.addEventListener("input", function () {
     fetch("https://692ad7077615a15ff24dd6b2.mockapi.io/api/v1/products")
         .then((res) => res.json())
         .then((res) => {
-       let newRes = res.filter((obj) =>
-            obj.full_name.toLowerCase().includes(this.value.toLowerCase())
-)
-            createdUI(newRes)
-        })
-})
+            let newres = res.filter((obj) =>
+                obj.full_name.toLowerCase().includes(this.value.toLowerCase())
+            );
+            createdUI(newres);
+        });
+});

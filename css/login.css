@@ -52,6 +52,7 @@ body {
 }
 
 .content form {
+    height: 440px;
     width: 450px;
     background: #212026;
     border-radius: 10px;
@@ -125,6 +126,7 @@ body {
     background: #b757e4;
     text-transform: uppercase;
     color: white;
+    cursor: pointer;
 }
 
 .content form input[type="password"] {
