@@ -236,6 +236,8 @@ main table {
 
 main table td {
     padding: 10px 0 10px 20px;
+    white-space: nowrap;
+
 
 }
 
@@ -246,9 +248,20 @@ main table th {
     
 }
 
+/* main table tr{
+    transition: all 1s; 
+      transform: scale(1);
+}
+
+main table tr:hover{
+    transition: all 1s; 
+      transform: scale(1.03);
+      
+} */
+
 main table .tr {
     height: 50px;
-    background: #8397ff;
+    background-color: #39598d;
     color: rgb(255, 255, 255);
     
 }
