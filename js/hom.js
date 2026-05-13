@@ -210,3 +210,6 @@ search.addEventListener("input", function () {
             createdUI(newres);
         });
 });
+
+
+console.log("sayt ishlamoqda");
